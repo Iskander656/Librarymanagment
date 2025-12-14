@@ -13,9 +13,6 @@
 
 <body>
     @include('layouts.nav')
-    @include('layouts.hero')
-    @include('layouts.testimonials')
-    @include('layouts.filler')
 
     <main class="py-4">
         @yield('content')

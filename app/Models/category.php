@@ -2,20 +2,22 @@
 
 namespace App\Models;
 
-use App\Models\book;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
+use App\Models\Book;
 
-class category extends Model
+class Category extends Model
 {
-    protected $guarded = [
-        'id',
-    ];
+    use HasFactory;
+
+    protected $guarded = ['id'];
 
     protected $fillable = [
         'name',
+        'description',
     ];
 
     public function books(){
-        return $this->hasMany(book::class);
+        return $this->hasMany(Book::class, 'category_id');
     }
 }

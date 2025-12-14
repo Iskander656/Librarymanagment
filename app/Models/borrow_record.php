@@ -2,7 +2,7 @@
 
 namespace App\Models;
 
-use App\Models\book;
+use App\Models\Book;
 use Illuminate\Database\Eloquent\Model;
 
 class borrow_record extends Model
@@ -19,6 +19,6 @@ class borrow_record extends Model
     ];
 
     public function book(){
-        return $this->belongsTo(book::class);
+        return $this->belongsTo(Book::class);
     }
 }

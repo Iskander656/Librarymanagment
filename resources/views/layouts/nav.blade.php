@@ -9,10 +9,11 @@
 
          <div class="collapse navbar-collapse" id="navbarNav">
              <ul class="navbar-nav ms-auto">
-                 <li class="nav-item"><a class="nav-link active" aria-current="page" href="{{ route('home') }}">Home</a></li>
-                 <li class="nav-item"><a class="nav-link" href="#">Catalog</a></li>
-                 <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
-                 <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                 <li class="nav-item"><a class="nav-link" href="{{ route('home') }}">Home</a></li>
+                 <li class="nav-item"><a class="nav-link" href="{{ route('books.index') }}">Books</a></li>
+                 <li class="nav-item"><a class="nav-link" href="{{ route('authors.index') }}">Authors</a></li>
+                 <li class="nav-item"><a class="nav-link" href="{{ route('categories.index') }}">Categories</a></li>
+                 <li class="nav-item"><a class="nav-link" href="{{ route('borrows.index') }}">Borrow Records</a></li>
              </ul>
 
              <form class="d-flex ms-lg-3">
@@ -25,4 +26,3 @@
          </div>
      </div>
  </nav>
-

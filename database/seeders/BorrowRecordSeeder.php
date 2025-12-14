@@ -2,7 +2,7 @@
 
 namespace Database\Seeders;
 
-use App\Models\book;
+use App\Models\Book;
 use App\Models\borrow_record;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
@@ -16,7 +16,7 @@ class BorrowRecordSeeder extends Seeder
     {
         $objs = [
             [
-                'book_id' => book::inRandomOrder()->first()->id,
+                'book_id' => Book::inRandomOrder()->first()->id,
                 'borrower_name' => fake()->name(),
                 'borrowed_at' => fake()->date('2025-11-15'),
                 'returned_at' => fake()->date('2025-12-01'),

@@ -2,30 +2,30 @@
 
 namespace App\Models;
 
-use App\Models\Author;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
+use App\Models\Author;
+use App\Models\Category;
 
-class book extends Model
+class Book extends Model
 {
-    protected $guarded = [
-        'id',
-    ];
+    use HasFactory;
 
     protected $fillable = [
+        'title',
         'author_id',
         'category_id',
         'published_year',
+        'status',
     ];
 
-    public function author(){
-        return $this->belongsTo(Author::class);
+    public function author()
+    {
+        return $this->belongsTo(Author::class); // uses author_id
     }
 
-    public function category() {
-        return $this->hasMany(category::class);
-    }
-
-    public function borrowRecorded(){
-        return $this->hasMany(borrow_record::class);
+    public function category()
+    {
+        return $this->belongsTo(Category::class); // uses category_id
     }
 }

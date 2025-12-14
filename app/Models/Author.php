@@ -2,7 +2,7 @@
 
 namespace App\Models;
 
-use App\Models\book;
+use App\Models\Book;
 use Illuminate\Database\Eloquent\Model;
 
 class Author extends Model
@@ -17,6 +17,6 @@ class Author extends Model
     ];
 
     public function books(){
-        return $this->hasMany(book::class);
+        return $this->hasMany(Book::class);
     }
 }
