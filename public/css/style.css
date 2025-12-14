@@ -1,0 +1,42 @@
+/* Custom styles to enhance the library theme */
+:root {
+    --library-dark: #2c3e50; /* Deep Navy Blue */
+    --library-gold: #f39c12; /* Warm Gold/Amber */
+    --library-cream: #ecf0f1; /* Light Gray/Cream */
+}
+
+.bg-library-dark {
+    background-color: var(--library-dark) !important;
+}
+.text-library-gold {
+    color: var(--library-gold) !important;
+}
+
+/* Navbar Link Hover Effect */
+.navbar-nav .nav-link {
+    color: var(--library-cream) !important;
+    transition: color 0.3s;
+}
+.navbar-nav .nav-link:hover {
+    color: var(--library-gold) !important;
+}
+
+/* Testimonial Card Styling */
+.testimonial-card {
+    background: var(--library-cream);
+    border-left: 5px solid var(--library-gold);
+    padding: 30px;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    height: 100%; /* Ensures cards in a row are the same height */
+}
+
+/* Hero Section Background (Can be replaced with a real image) */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("https://placehold.co/1200x500/2c3e50/ecf0f1?text=Grand+Library+Facade");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 5rem 0;
+}
